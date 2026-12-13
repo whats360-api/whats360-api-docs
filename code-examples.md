@@ -8,7 +8,7 @@ Generated from the documented parameters in [api-reference.md](api-reference.md)
 `GET /send-text`  Parameters: token, instance_id, jid, msg
 
 ```bash
-curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&msg=Hello"
+curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&msg=Hello"
 ```
 
 ```php
@@ -16,7 +16,7 @@ curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE
 $q = http_build_query([
   'token' => 'YOUR_TOKEN',
   'instance_id' => 'DEVICE_ID',
-  'jid' => '201234567890@s.whatsapp.net',
+  'jid' => '201030741766@s.whatsapp.net',
   'msg' => 'Hello'
 ]);
 $ch = curl_init('https://whats360.live/api/v1/send-text?' . $q);
@@ -28,7 +28,7 @@ echo curl_exec($ch);
 const q = new URLSearchParams({
   token: 'YOUR_TOKEN',
   instance_id: 'DEVICE_ID',
-  jid: '201234567890@s.whatsapp.net',
+  jid: '201030741766@s.whatsapp.net',
   msg: 'Hello',
 });
 const res = await fetch(`https://whats360.live/api/v1/send-text?${q}`, { method: 'GET' });
@@ -40,7 +40,7 @@ import urllib.parse, urllib.request
 q = urllib.parse.urlencode({
     "token": "YOUR_TOKEN",
     "instance_id": "DEVICE_ID",
-    "jid": "201234567890@s.whatsapp.net",
+    "jid": "201030741766@s.whatsapp.net",
     "msg": "Hello",
 })
 req = urllib.request.Request(f"https://whats360.live/api/v1/send-text?{q}", method="GET")
@@ -51,7 +51,7 @@ print(urllib.request.urlopen(req).read().decode())
 `GET /send-image`  Parameters: token, instance_id, jid, imageurl, caption?
 
 ```bash
-curl "https://whats360.live/api/v1/send-image?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&imageurl=https://example.com/image.jpg"
+curl "https://whats360.live/api/v1/send-image?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&imageurl=https://example.com/image.jpg"
 ```
 
 ```php
@@ -59,7 +59,7 @@ curl "https://whats360.live/api/v1/send-image?token=YOUR_TOKEN&instance_id=DEVIC
 $q = http_build_query([
   'token' => 'YOUR_TOKEN',
   'instance_id' => 'DEVICE_ID',
-  'jid' => '201234567890@s.whatsapp.net',
+  'jid' => '201030741766@s.whatsapp.net',
   'imageurl' => 'https://example.com/image.jpg'
 ]);
 $ch = curl_init('https://whats360.live/api/v1/send-image?' . $q);
@@ -71,7 +71,7 @@ echo curl_exec($ch);
 const q = new URLSearchParams({
   token: 'YOUR_TOKEN',
   instance_id: 'DEVICE_ID',
-  jid: '201234567890@s.whatsapp.net',
+  jid: '201030741766@s.whatsapp.net',
   imageurl: 'https://example.com/image.jpg',
 });
 const res = await fetch(`https://whats360.live/api/v1/send-image?${q}`, { method: 'GET' });
@@ -83,7 +83,7 @@ import urllib.parse, urllib.request
 q = urllib.parse.urlencode({
     "token": "YOUR_TOKEN",
     "instance_id": "DEVICE_ID",
-    "jid": "201234567890@s.whatsapp.net",
+    "jid": "201030741766@s.whatsapp.net",
     "imageurl": "https://example.com/image.jpg",
 })
 req = urllib.request.Request(f"https://whats360.live/api/v1/send-image?{q}", method="GET")
@@ -94,7 +94,7 @@ print(urllib.request.urlopen(req).read().decode())
 `GET /send-video`  Parameters: token, instance_id, jid, videourl, caption?
 
 ```bash
-curl "https://whats360.live/api/v1/send-video?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&videourl=https://example.com/video.mp4"
+curl "https://whats360.live/api/v1/send-video?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&videourl=https://example.com/video.mp4"
 ```
 
 ```php
@@ -102,7 +102,7 @@ curl "https://whats360.live/api/v1/send-video?token=YOUR_TOKEN&instance_id=DEVIC
 $q = http_build_query([
   'token' => 'YOUR_TOKEN',
   'instance_id' => 'DEVICE_ID',
-  'jid' => '201234567890@s.whatsapp.net',
+  'jid' => '201030741766@s.whatsapp.net',
   'videourl' => 'https://example.com/video.mp4'
 ]);
 $ch = curl_init('https://whats360.live/api/v1/send-video?' . $q);
@@ -114,7 +114,7 @@ echo curl_exec($ch);
 const q = new URLSearchParams({
   token: 'YOUR_TOKEN',
   instance_id: 'DEVICE_ID',
-  jid: '201234567890@s.whatsapp.net',
+  jid: '201030741766@s.whatsapp.net',
   videourl: 'https://example.com/video.mp4',
 });
 const res = await fetch(`https://whats360.live/api/v1/send-video?${q}`, { method: 'GET' });
@@ -126,7 +126,7 @@ import urllib.parse, urllib.request
 q = urllib.parse.urlencode({
     "token": "YOUR_TOKEN",
     "instance_id": "DEVICE_ID",
-    "jid": "201234567890@s.whatsapp.net",
+    "jid": "201030741766@s.whatsapp.net",
     "videourl": "https://example.com/video.mp4",
 })
 req = urllib.request.Request(f"https://whats360.live/api/v1/send-video?{q}", method="GET")
@@ -137,7 +137,7 @@ print(urllib.request.urlopen(req).read().decode())
 `GET /send-audio`  Parameters: token, instance_id, jid, audiourl
 
 ```bash
-curl "https://whats360.live/api/v1/send-audio?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&audiourl=https://example.com/audio.mp3"
+curl "https://whats360.live/api/v1/send-audio?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&audiourl=https://example.com/audio.mp3"
 ```
 
 ```php
@@ -145,7 +145,7 @@ curl "https://whats360.live/api/v1/send-audio?token=YOUR_TOKEN&instance_id=DEVIC
 $q = http_build_query([
   'token' => 'YOUR_TOKEN',
   'instance_id' => 'DEVICE_ID',
-  'jid' => '201234567890@s.whatsapp.net',
+  'jid' => '201030741766@s.whatsapp.net',
   'audiourl' => 'https://example.com/audio.mp3'
 ]);
 $ch = curl_init('https://whats360.live/api/v1/send-audio?' . $q);
@@ -157,7 +157,7 @@ echo curl_exec($ch);
 const q = new URLSearchParams({
   token: 'YOUR_TOKEN',
   instance_id: 'DEVICE_ID',
-  jid: '201234567890@s.whatsapp.net',
+  jid: '201030741766@s.whatsapp.net',
   audiourl: 'https://example.com/audio.mp3',
 });
 const res = await fetch(`https://whats360.live/api/v1/send-audio?${q}`, { method: 'GET' });
@@ -169,7 +169,7 @@ import urllib.parse, urllib.request
 q = urllib.parse.urlencode({
     "token": "YOUR_TOKEN",
     "instance_id": "DEVICE_ID",
-    "jid": "201234567890@s.whatsapp.net",
+    "jid": "201030741766@s.whatsapp.net",
     "audiourl": "https://example.com/audio.mp3",
 })
 req = urllib.request.Request(f"https://whats360.live/api/v1/send-audio?{q}", method="GET")
@@ -180,7 +180,7 @@ print(urllib.request.urlopen(req).read().decode())
 `GET /send-doc`  Parameters: token, instance_id, jid, docurl, caption?
 
 ```bash
-curl "https://whats360.live/api/v1/send-doc?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&docurl=https://example.com/file.pdf"
+curl "https://whats360.live/api/v1/send-doc?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&docurl=https://example.com/file.pdf"
 ```
 
 ```php
@@ -188,7 +188,7 @@ curl "https://whats360.live/api/v1/send-doc?token=YOUR_TOKEN&instance_id=DEVICE_
 $q = http_build_query([
   'token' => 'YOUR_TOKEN',
   'instance_id' => 'DEVICE_ID',
-  'jid' => '201234567890@s.whatsapp.net',
+  'jid' => '201030741766@s.whatsapp.net',
   'docurl' => 'https://example.com/file.pdf'
 ]);
 $ch = curl_init('https://whats360.live/api/v1/send-doc?' . $q);
@@ -200,7 +200,7 @@ echo curl_exec($ch);
 const q = new URLSearchParams({
   token: 'YOUR_TOKEN',
   instance_id: 'DEVICE_ID',
-  jid: '201234567890@s.whatsapp.net',
+  jid: '201030741766@s.whatsapp.net',
   docurl: 'https://example.com/file.pdf',
 });
 const res = await fetch(`https://whats360.live/api/v1/send-doc?${q}`, { method: 'GET' });
@@ -212,7 +212,7 @@ import urllib.parse, urllib.request
 q = urllib.parse.urlencode({
     "token": "YOUR_TOKEN",
     "instance_id": "DEVICE_ID",
-    "jid": "201234567890@s.whatsapp.net",
+    "jid": "201030741766@s.whatsapp.net",
     "docurl": "https://example.com/file.pdf",
 })
 req = urllib.request.Request(f"https://whats360.live/api/v1/send-doc?{q}", method="GET")
