@@ -40,7 +40,7 @@ paths:
       - name: jid
         in: query
         required: true
-        description: WhatsApp chat ID, e.g. 201234567890@s.whatsapp.net.
+        description: WhatsApp chat ID, e.g. 201030741766@s.whatsapp.net.
         schema:
           type: string
       - name: msg
@@ -81,7 +81,7 @@ paths:
       - name: jid
         in: query
         required: true
-        description: WhatsApp chat ID, e.g. 201234567890@s.whatsapp.net.
+        description: WhatsApp chat ID, e.g. 201030741766@s.whatsapp.net.
         schema:
           type: string
       - name: imageurl
@@ -128,7 +128,7 @@ paths:
       - name: jid
         in: query
         required: true
-        description: WhatsApp chat ID, e.g. 201234567890@s.whatsapp.net.
+        description: WhatsApp chat ID, e.g. 201030741766@s.whatsapp.net.
         schema:
           type: string
       - name: videourl
@@ -175,7 +175,7 @@ paths:
       - name: jid
         in: query
         required: true
-        description: WhatsApp chat ID, e.g. 201234567890@s.whatsapp.net.
+        description: WhatsApp chat ID, e.g. 201030741766@s.whatsapp.net.
         schema:
           type: string
       - name: audiourl
@@ -216,7 +216,7 @@ paths:
       - name: jid
         in: query
         required: true
-        description: WhatsApp chat ID, e.g. 201234567890@s.whatsapp.net.
+        description: WhatsApp chat ID, e.g. 201030741766@s.whatsapp.net.
         schema:
           type: string
       - name: docurl
