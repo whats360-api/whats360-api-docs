@@ -6,7 +6,7 @@ Labels used throughout: **unverified** (user-supplied technical notes, not indep
 
 Verified from the platform's own public page (https://whats360.live/llms.txt, fetched Nov 25, 2026): the service connects WhatsApp numbers by QR code and is not the official WhatsApp Business API, and it offers a free trial with no card required.
 
-Questions about integrating: chat with the team on WhatsApp (https://wa.me/201234567890) - it is the first contact channel - or email info@whats360.live.
+Questions about integrating: chat with the team on WhatsApp (https://wa.me/201030741766) - it is the first contact channel - or email info@whats360.live.
 
 ## 1. Start here
 
@@ -53,7 +53,7 @@ Questions about integrating: chat with the team on WhatsApp (https://wa.me/20123
 
 ## 9. Test data
 
-Use placeholders only: `YOUR_TOKEN`, `DEVICE_ID`, numbers like `201234567890`, `abc123`. The notes mention a `&sandbox=true` test mode - **unverified**, confirm in your dashboard before relying on it.
+Use placeholders only: `YOUR_TOKEN`, `DEVICE_ID`, numbers like `201030741766`, `abc123`. The notes mention a `&sandbox=true` test mode - **unverified**, confirm in your dashboard before relying on it.
 
 ## 10. FAQ
 
