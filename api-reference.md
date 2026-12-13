@@ -6,7 +6,7 @@ Base URL: `https://whats360.live/api/v1`
 Every request needs a `token` query parameter. An invalid or expired token returns `401`. Most requests also need `instance_id`, the ID of the connected WhatsApp number (device) that performs the action.
 
 ```
-GET https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&msg=Hello
+GET https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&msg=Hello
 ```
 
 `jid` is the WhatsApp chat ID. For a normal number: `<international number>@s.whatsapp.net`.
@@ -76,7 +76,7 @@ Error:
 ## curl examples
 ```bash
 # Send text
-curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201234567890@s.whatsapp.net&msg=Hello"
+curl "https://whats360.live/api/v1/send-text?token=YOUR_TOKEN&instance_id=DEVICE_ID&jid=201030741766@s.whatsapp.net&msg=Hello"
 # List devices
 curl "https://whats360.live/api/v1/instances?token=YOUR_TOKEN"
 # Create device
