@@ -5,6 +5,7 @@ Reference for the [whats360.live](https://whats360.live) WhatsApp REST API: send
 Base URL: `https://whats360.live/api/v1`
 
 ## Contents
+- [Developer dashboard and sandbox notes](dashboard-developer-notes.md)
 - [API reference](api-reference.md)
 - [Quick start](quick-start.md)
 - [Campaigns (create, recipients, start, status)](campaigns.md)
