@@ -1,0 +1,10 @@
+# Using the developer dashboard and API reference
+
+Open Developers in your Whats360 dashboard. The screen groups the documentation into Overview, Send Messages, Device Management, Campaigns, Messenger and Instagram, and API Reference. This page describes what was visible in the dashboard. It does not add endpoints to the contract or claim successful live calls.
+
+- [Quick start](quick-start.md) covers the sending workflow, and the [API reference](api-reference.md) lists the documented operations. HTTP method, path, token placement, and request fields should come from the reference for the specific operation. Do not construct endpoints from dashboard page URLs.
+- [Campaigns](campaigns.md) separates campaign creation, recipient management, and start/stop controls. Review recipients, consent, device, hours and time zone before any live start call. Creating a draft is not a test of delivery.
+- The developer portal describes a `sandbox=true` parameter for tests without real sending. It was visible in the dashboard but not verified by live API calls in this review. Do not assume it suppresses device changes, token changes, or all other state changes. Confirm the behavior of the operation you are testing, use a dedicated test account or device, and only use recipients you control.
+- The dashboard indicates token regeneration invalidates the previous token. Plan for the change and update affected integrations. Never paste credentials, request URLs containing credentials, or production device IDs into tickets, screenshots, logs, or code.
+- For `463`, the dashboard associates the error with a recipient conversation requirement. The response mapping was not live-tested and is not a guarantee about every `463` response. Follow [the error guide](errors.md); don't contact a recipient to get around a platform restriction.
+- The Messenger and Instagram tab is not evidence of complete endpoint coverage or of a working account link. Confirm supported operations and permissions for that channel rather than assuming WhatsApp request examples apply. See [known gaps](known-gaps.md).
