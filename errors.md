@@ -21,7 +21,8 @@ Everything in the "verified" column was captured on 29 December 2026 against `ht
 | 400 | `name is required` | `campaigns/create` without `name` | yes |
 | 400 | `Campaign must be in draft, paused, or scheduled state` | `campaigns/start` on a campaign that is not startable | yes |
 | 404 | `Campaign not found` | Unknown `campaign_id` | yes |
-| 403 | limit reached | Monthly quota or plan limit reached | not reproduced |
+| 400 | `تم الوصول للحد الأقصى من استدعاءات الـ API (used/max)` | Monthly API quota used up | yes, on a Free plan |
+| 403 | limit reached | Plan limit reached | not reproduced |
 | 463 | WhatsApp refused the recipient | WhatsApp-side restriction, see below | not reproduced |
 | 500 | server error | Unexpected failure on our side | not reproduced |
 
@@ -42,6 +43,24 @@ Example bodies as they arrive:
 ## Unknown paths return an HTML page, not JSON
 
 A path that does not exist (for example `/api/v1/nope`) returns a `404` HTML error page, not the JSON envelope. A client that always parses JSON will throw on that response, so check the content type before parsing.
+
+## When the monthly API quota is used up
+
+Verified on a Free plan (100 requests/month) on 29 December 2026 by spending the quota and calling again:
+
+```
+HTTP/1.1 400 Bad Request
+Content-Type: application/json
+
+{"error":"تم الوصول للحد الأقصى من استدعاءات الـ API (100/100)","success":false}
+```
+
+- The status is `400`, not `403` or `429`, and no rate-limit header comes back.
+- The message is Arabic and carries used/max in parentheses. Match on the message, or on `success: false` plus a `400` after the quota is known to be spent.
+- Every endpoint is refused, not only sends: device list, device status, campaign list and sends all answer this body.
+- `&sandbox=true` sends are the exception. They still answer `200` with the sandbox body and are not blocked by the quota.
+- The quota renews at the start of the calendar month, not 30 days after signup. The dashboard's usage card reads "الاستخدام هذا الشهر — يتجدد أول يناير 2027" and shows `100 / 100` with "موقوف" beside it.
+- The token stays valid: a wrong token still answers `invalid token`, so a client can tell a bad token from a spent quota by the message.
 
 ## Error 463
 

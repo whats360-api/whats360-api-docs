@@ -8,7 +8,7 @@ Read from the whats360.live product on 29 December 2026: plan limits from `GET h
 
 - There is no per-minute or per-second limit on the API today. A burst of 40 requests in a row answered normally (`400`, missing token); none returned `429` and no rate-limit headers came back.
 - The limit that does apply is the monthly request quota of your plan (API requests/month in the table below). The Developers (API) page and the Subscription page show the counter as used / max.
-- When the quota is used up the API stops serving that token until the period renews or the plan is upgraded. The exact response body for an exhausted quota is not documented yet.
+- When the quota is used up every API call is refused with `400 {"error":"تم الوصول للحد الأقصى من استدعاءات الـ API (used/max)","success":false}`, sandbox sends excepted, until the calendar month turns. See [errors](errors.md).
 - Which calls count toward the counter (successful only, or every request) is not documented yet.
 
 ## Monthly quotas per plan
@@ -117,6 +117,5 @@ The body is compact JSON (no spaces). The signature covers exactly those bytes.
 
 ## Still open
 
-- The error body returned when the monthly API quota is exhausted.
 - Which requests count toward the API counter.
 - Whether a webhook with an empty Secret sends no `X-Webhook-Signature` header at all.
