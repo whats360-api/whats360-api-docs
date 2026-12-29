@@ -33,6 +33,17 @@ Reading the table:
 - **Smart API Sender auto-rules:** switched on in the plan editor, but the plan does not offer auto-rules, so the table says "not available" rather than a number.
 - **HookURL links** (the incoming store links on `/user/hookurl`) are unlimited on every plan.
 
+## Devices per plan, and where the limit is enforced
+
+The device count per plan is the Devices column in the table above.
+
+What enforces it, verified on 29 December 2026:
+
+- **The dashboard enforces it.** On a Free plan (one device), a second device is refused with the message "لقد وصلت للحد الأقصى — قم بترقية خطتك لإضافة أجهزة أخرى" and the device list shows `1 / 1`.
+- **`GET /instances/create` does not enforce it.** On a 50-device plan the API accepted 51 devices. Nothing in the response says the plan is exceeded.
+- **`GET /instances/connect` does not refuse at that point either.** Connecting a device past the limit answers `{"phone":"","qr":"","status":"qr_pending","success":true}`.
+- Not verified: whether the QR scan itself is refused once a device is past the plan limit. That needs a phone to scan, so treat the device count as the number you may use, and do not plan to run more devices than the plan allows.
+
 ## Webhook delivery rate and retries
 
 - 60 requests per minute per webhook (dashboard default).
