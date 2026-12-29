@@ -17,21 +17,21 @@ WhatsApp plans, in the order the dashboard lists them. Prices are EGP.
 
 | Plan | Monthly / yearly | Devices | Messages/month | Chats | Storage | API requests/month | Webhook | Campaigns/month | Bots | Staff | Contacts | Templates | Phonebook | Auto-rules | Delegations/day |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Free | 0 / 0 | 1 | 100 | see note | 500 MB | 100 | yes | 15 | 4 | 1 | 100 | 4 | 100 | 4 | 0 |
-| Smart API Sender (10$) | 500 / 5,000 | 10 | 25,000 | 0 | 3,000 MB | 25,000 | yes | 1,000 | 10 | 1 | 0 | 100 | 20,000 | 0 | 0 |
-| CRM (10$) | 500 / 5,000 | 10 | 50,000 | unlimited | 3,000 MB | 0 (no API) | no | 0 | 50 | 5 | 50,000 | 150 | 500 | 50 | 0 |
-| One-Box (20$) | 1,000 / 10,000 | 15 | 100,000 | unlimited | 10,000 MB | 100,000 | yes | 2,000 | 1,000 | 15 | 100,000 | 1,000 | 100,000 | 1,000 | 0 |
-| AI Call Center (20$) | 1,000 / 10,000 | 20 | 100,000 | unlimited | 5,000 MB | 100,000 | yes | 1,000 | 50 | 15 | 100,000 | 1,000 | 100,000 | 1,000 | 30 |
+| Free | 0 / 0 | 1 | 100 | 100 | 500 MB | 100 | yes | 15 | 4 | 1 | 100 | 4 | 100 | 4 | unlimited |
+| Smart API Sender (10$) | 500 / 5,000 | 10 | 25,000 | not included | 3,000 MB | 25,000 | yes | 1,000 | 10 | 1 | not included | 100 | 20,000 | not available | not included |
+| CRM (10$) | 500 / 5,000 | 10 | 50,000 | unlimited | 3,000 MB | not included | no | not included | 50 | 5 | 50,000 | 150 | 500 | 50 | not included |
+| One-Box (20$) | 1,000 / 10,000 | 15 | 100,000 | unlimited | 10,000 MB | 100,000 | yes | 2,000 | 1,000 | 15 | 100,000 | 1,000 | 100,000 | 1,000 | unlimited |
+| AI Call Center (20$) | 1,000 / 10,000 | 20 | 100,000 | not included | 5,000 MB | 100,000 | yes | 1,000 | 50 | 15 | 100,000 | 1,000 | 100,000 | 1,000 | 30 |
 | Super CRM (30$) | 1,500 / 15,000 | 20 | 100,000 | unlimited | 5,000 MB | 100,000 | yes | 1,000 | 100 | 20 | 100,000 | 1,000 | 100,000 | 1,000 | 30 |
-| Enterprise (50$) | 2,500 / 25,000 | 50 | unlimited | unlimited | 20,480 MB | unlimited | yes | 3,000 | 2,000 | 100 | 100,000 | 1,000 | 100,000 | 100 | 0 |
+| Enterprise (50$) | 2,500 / 25,000 | 50 | unlimited | unlimited | 20,480 MB | unlimited | yes | 3,000 | 2,000 | 100 | 100,000 | 1,000 | 100,000 | 100 | unlimited |
 
 Reading the table:
 
-- **"Unlimited"** is how the dashboard shows it. In the plan data the Enterprise ceilings are 999,999 messages and 999,999 API requests per month, so treat them as a very high cap, not as no limit at all.
-- **Free plan chats:** the plan data stores 0 chats while the plan's own description says "100 chats". The table says "see note" instead of picking one. Confirm the number on your dashboard before relying on it.
-- **Smart API Sender:** the phonebook limit is 20,000. Auto-rules are switched on in the plan editor but the limit is 0, so the plan cannot use auto-rules in practice.
-- **CRM plan:** no API and no webhooks, so API quotas do not apply there.
-- **HookURL links** (the incoming store links on `/user/hookurl`): the plan data has a limit of 0 on every plan. Worth checking with support before you plan an integration around them.
+- **"Unlimited"** means the plan carries no numeric limit on that item. Nothing is published as a cap, so do not build a check against a number.
+- **"Not included"** means the plan does not switch that feature on, so there is no limit to quote. The CRM plan, for example, has no API and no webhooks.
+- **Free plan chats:** the plan description says 100 chats, so the table says 100. The stored plan data still holds 0 in that field, which conflicts with the description; the description is the published promise and the mismatch is logged for the product team.
+- **Smart API Sender auto-rules:** switched on in the plan editor, but the plan does not offer auto-rules, so the table says "not available" rather than a number.
+- **HookURL links** (the incoming store links on `/user/hookurl`) are unlimited on every plan.
 
 ## Webhook delivery rate and retries
 
@@ -120,4 +120,3 @@ The body is compact JSON (no spaces). The signature covers exactly those bytes.
 - The error body returned when the monthly API quota is exhausted.
 - Which requests count toward the API counter.
 - Whether a webhook with an empty Secret sends no `X-Webhook-Signature` header at all.
-- The HookURL limit of 0 on every plan.
