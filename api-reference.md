@@ -2,6 +2,8 @@
 
 Base URL: `https://whats360.live/api/v1`
 
+See also: [rate limits, quotas and webhook signatures](rate-limits-and-quotas.md) (English and Arabic).
+
 ## Authentication
 Every request needs a `token` query parameter. An invalid or expired token returns `401`. Most requests also need `instance_id`, the ID of the connected WhatsApp number (device) that performs the action.
 
